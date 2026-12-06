@@ -94,11 +94,33 @@ def tag_board(cid, name, count):
             f'<span class="board-count">{count} 道</span></a>')
 
 
+# 按主料分类：看菜名和第一组食材的前两样；JSON 里写了 "kinds" 就以它为准
+KINDS = [
+    ("pork", "猪肉", re.compile(r"猪|五花|排骨|肋排|里脊|腰花|二刀肉|梅头|(?<![牛羊鸡])肉末|(?<![牛羊鸡])肉馅|腊肉|腊肠|扣肉|狮子头|圆子|樱桃肉|刀板香")),
+    ("poultry", "鸡鸭", re.compile(r"鸡(?!蛋)|鸭|鸽")),
+    ("beeflamb", "牛羊", re.compile(r"牛|羊")),
+    ("seafood", "鱼虾", re.compile(r"鱼|虾|蟹|蛎|鳝|蛏|海参|鲍")),
+    ("veg", "豆腐素菜", re.compile(r"豆腐|干丝|四季豆|豆角|笋|萝卜|地瓜|红薯|茄子")),
+    ("staple", "主食汤甜", re.compile(r"面|饭|河粉|粉丝|汤|羹")),
+]
+
+
+def kinds(d):
+    if d.get("kinds"):
+        return d["kinds"]
+    # 菜名加头两样主料；“鱼香”不是鱼，淀粉里的“红薯”不算素菜
+    main = [i[0] for i in d["ingredients"][0]["items"] if "淀粉" not in i[0]][:2]
+    text = (d["name"] + " " + " ".join(main)).replace("鱼香", "")
+    return [k for k, _, rx in KINDS if rx.search(text)]
+
+
 def card(d, ph, base=""):
     img = f'{base}photos/{d["id"]}.jpg' if d["id"] in ph else f'{base}steps/{d["id"]}/{len(d["steps"]):02d}.svg'
     cls = "card-img" if d["id"] in ph else "card-img card-img-svg"
-    words = " ".join([d["name"], d["en"], CNAME[d["cuisine"]], d["origin"], *d["flavor"]])
-    return (f'<a class="card" href="{base}r/{d["id"]}.html" data-diff="{d["difficulty"]}" data-words="{e(words.lower())}">'
+    ingr = [i[0] for g in d["ingredients"] for i in g["items"]]
+    words = " ".join([d["name"], d["en"], CNAME[d["cuisine"]], d["origin"], *d["flavor"], *ingr])
+    return (f'<a class="card" href="{base}r/{d["id"]}.html" data-diff="{d["difficulty"]}" '
+            f'data-kinds="{" ".join(kinds(d))}" data-words="{e(words.lower())}">'
             f'<span class="{cls}"><img src="{img}" alt="{e(d["name"])}" loading="lazy"></span>'
             f'<span class="card-body"><span class="card-name">{e(d["name"])}</span>'
             f'<span class="card-en">{e(d["en"])}</span>'
@@ -124,14 +146,17 @@ def page_index(recipes, ph):
                '<label class="search"><span class="sr">搜索菜名或口味</span>'
                '<input id="q" type="search" placeholder="搜菜名、口味或食材，比如：鱼、酸甜、豆腐" autocomplete="off"></label>'
                '<label class="easy"><input id="easy" type="checkbox"> 只看新手能做的</label>'
-               '</div></div><main class="wrap">')
+               '<div class="kinds" role="group" aria-label="按主料筛选">'
+               '<button type="button" data-kind="" aria-pressed="true">全部</button>' +
+               "".join(f'<button type="button" data-kind="{k}" aria-pressed="false">{n}</button>' for k, n, _ in KINDS) +
+               '</div></div></div><main class="wrap">')
     for cid, name, region, desc in CUISINES:
         if not by[cid]:
             continue
         out.append(f'<section class="cuisine cuisine-{cid}" id="{cid}">'
                    f'<div class="cuisine-head"><h2>{name}</h2><p class="region">{region}</p><p class="cdesc">{desc}</p></div>'
                    '<div class="cards">' + "".join(card(d, ph) for d in by[cid]) + '</div></section>')
-    out.append('<p class="empty" id="empty" hidden>没有找到符合条件的菜。换个关键词，或者取消“只看新手能做的”。</p>')
+    out.append('<p class="empty" id="empty" hidden>没有找到符合条件的菜。换个关键词，或者点“全部”、取消“只看新手能做的”。</p>')
     out.append('<section class="howto"><h2>怎么看步骤图</h2><div class="legend">'
                '<div><img src="steps/mapo-tofu/04.svg" alt="步骤图示例" loading="lazy"></div>'
                '<ul><li><b>左上角</b>是步骤号和这一步的要点。</li>'

@@ -5,6 +5,8 @@
   var q = document.getElementById("q");
   var easy = document.getElementById("easy");
   if (q && easy) {
+    var kind = "";
+    var kindBtns = document.querySelectorAll("[data-kind]");
     var filter = function () {
       var words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
       var shown = 0;
@@ -12,6 +14,7 @@
         var n = 0;
         sec.querySelectorAll(".card").forEach(function (c) {
           var ok = (!easy.checked || +c.dataset.diff <= 2) &&
+            (!kind || (" " + c.dataset.kinds + " ").indexOf(" " + kind + " ") >= 0) &&
             words.every(function (w) { return c.dataset.words.indexOf(w) >= 0; });
           c.hidden = !ok;
           if (ok) n++;
@@ -23,6 +26,13 @@
     };
     q.addEventListener("input", filter);
     easy.addEventListener("change", filter);
+    kindBtns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        kind = b.dataset.kind;
+        kindBtns.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        filter();
+      });
+    });
   }
 
   // 食材勾选，按菜保存在本机

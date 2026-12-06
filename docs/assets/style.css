@@ -72,6 +72,10 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.25; mar
 .search input:focus { border-color: var(--cobalt); outline: none; box-shadow: 0 0 0 3px rgba(33, 64, 126, .15); }
 .easy { display: flex; gap: 8px; align-items: center; color: var(--ink-soft); cursor: pointer; }
 .easy input { width: 18px; height: 18px; accent-color: var(--cinnabar); }
+.kinds { display: flex; gap: 8px; flex-wrap: wrap; flex-basis: 100%; }
+.kinds button { font: 15px/1 var(--sans); padding: 8px 14px; border-radius: 999px; border: 1.5px solid var(--cobalt-soft); background: #fff; color: var(--ink-soft); cursor: pointer; }
+.kinds button:hover { border-color: var(--cobalt); color: var(--cobalt); }
+.kinds button[aria-pressed="true"] { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
 
 .cuisine { padding: 56px 0 8px; }
 .cuisine-head { display: grid; grid-template-columns: auto 1fr; column-gap: 20px; align-items: baseline; margin-bottom: 24px; max-width: 760px; }
@@ -224,6 +228,10 @@ body.cooking { overflow: hidden; }
 @media (max-width: 560px) {
   .wrap { padding: 0 16px; }
   .hero { padding-top: 32px; }
+  .toolbar-in { gap: 10px 16px; padding-top: 10px; padding-bottom: 10px; }
+  .kinds { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
+  .kinds::-webkit-scrollbar { display: none; }
+  .kinds button { flex: none; padding: 7px 12px; font-size: 14px; }
   .boards { grid-template-columns: repeat(4, 1fr); row-gap: 22px; }
   .boards::before { display: none; }
   .board-cord { display: none; }
