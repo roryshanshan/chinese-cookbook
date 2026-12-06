@@ -2,6 +2,10 @@
 
 > 闽菜 · 福建 · 泉州 / 厦门 · Minnan Braised Noodles (Quanzhou Lu Mian)
 
+<img src="../../docs/photos/minnan-lu-noodles.jpg" alt="闽南卤面" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★☆☆☆ 简单 | 约 50 分钟 | 4 人 | 咸鲜、浓稠、海味香、油葱香 |

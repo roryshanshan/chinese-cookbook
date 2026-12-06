@@ -194,9 +194,11 @@ def page_recipe(d, ph, prev, nxt):
                '<button class="btn-cook" type="button" data-open-cook>开始跟做</button>'
                '</div>')
     if p:
+        cap = ("AI 生成的示意图，不是实拍，实际做出来以步骤为准" if p.get("ai") else
+               f'图：{e(p["artist"] or "佚名")}，<a href="{e(p["page"])}">Wikimedia Commons</a>，'
+               f'<a href="{e(p.get("license_url") or p["page"])}">{e(p["license"])}</a>')
         out.append(f'<figure class="rphoto"><img src="{base}photos/{rid}.jpg" alt="{e(d["name"])}成品">'
-                   f'<figcaption>图：{e(p["artist"] or "佚名")}，<a href="{e(p["page"])}">Wikimedia Commons</a>，'
-                   f'<a href="{e(p.get("license_url") or p["page"])}">{e(p["license"])}</a></figcaption></figure>')
+                   f'<figcaption>{cap}</figcaption></figure>')
     else:
         out.append(f'<figure class="rphoto rphoto-svg"><img src="{base}steps/{rid}/{len(d["steps"]):02d}.svg" alt="{e(d["name"])}成品示意"></figure>')
     out.append('</header><main class="wrap rbody">')
@@ -270,6 +272,7 @@ def md_recipe(d, ph):
     p = ph.get(rid)
     if p:
         L += [f'<img src="{up}/docs/photos/{rid}.jpg" alt="{d["name"]}" width="720">', "",
+              "<sub>AI 生成的示意图，不是实拍</sub>" if p.get("ai") else
               f"<sub>图：{p['artist'] or '佚名'}，[Wikimedia Commons]({p['page']})，{p['license']}</sub>", ""]
     L += [f"| 难度 | 用时 | 份量 | 风味 |", "|---|---|---|---|",
           f"| {'★' * d['difficulty']}{'☆' * (5 - d['difficulty'])} {DIFF[d['difficulty']]} | {d['time']} | {d['serves']} | {'、'.join(d['flavor'])} |", "",
@@ -324,7 +327,7 @@ def md_readme(recipes, ph):
     L += ["## 关于这个项目", "",
           "- 菜谱参考了经典做法、名厨视频与公开资料，每道菜都写明了用量、火候和判断标准，并整理了常见翻车原因。",
           "- 步骤图由 [`tools/illustrate.py`](tools/illustrate.py) 根据菜谱数据自动绘制，风格统一，改数据就能改图。",
-          "- 成品照片来自 [Wikimedia Commons](https://commons.wikimedia.org/)，均为开放授权，作者与协议见各菜页面和 [CREDITS.md](CREDITS.md)。",
+          "- 成品照片来自 [Wikimedia Commons](https://commons.wikimedia.org/)，均为开放授权，作者与协议见各菜页面和 [CREDITS.md](CREDITS.md)；找不到实拍的几道用 AI 生成示意图，页面上有标注。",
           "- 视频链接到原作者的 YouTube 频道，版权归原作者；国内用户可点每道菜下方的哔哩哔哩搜索链接。", "",
           "## 参与贡献", "",
           "想加一道菜？复制 [`data/recipes/mapo-tofu.json`](data/recipes/mapo-tofu.json)，按 [AUTHORING.md](AUTHORING.md) 填写，然后：", "",
@@ -339,6 +342,9 @@ def md_credits(recipes, ph):
     for d in recipes:
         p = ph.get(d["id"])
         if p:
+            if p.get("ai"):
+                L.append(f"| {d['name']} | AI 生成示意图 | 不适用 | Commons 上没有合适的实拍照片 |")
+                continue
             L.append(f"| {d['name']} | {p['artist'] or '佚名'} | [{p['license']}]({p.get('license_url') or p['page']}) | [{p['title']}]({p['page']}) |")
     L += ["", "没有列出的菜使用本项目自绘的成品示意图。步骤图全部由本项目绘制，以 CC BY-SA 4.0 开放。", ""]
     return "\n".join(L)

@@ -2,6 +2,10 @@
 
 > 鲁菜 · 山东 · 济南（京鲁通行） · Stir-Fried Lamb with Scallions
 
+<img src="../../docs/photos/scallion-lamb.jpg" alt="葱爆羊肉" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★☆☆☆ 简单 | 25 分钟 | 2 人 | 葱香浓郁、咸鲜、肉嫩不膻、锅气足 |

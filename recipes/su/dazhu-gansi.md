@@ -2,6 +2,10 @@
 
 > 苏菜 · 江苏 · 扬州 · Braised Shredded Tofu with Chicken and Ham (Dazhu Gansi)
 
+<img src="../../docs/photos/dazhu-gansi.jpg" alt="大煮干丝" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★★★☆ 进阶 | 50 分钟 | 3～4 人 | 咸鲜、汤浓、绵软、清雅 |

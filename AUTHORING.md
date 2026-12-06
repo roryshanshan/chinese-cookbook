@@ -29,6 +29,7 @@ python3 tools/check.py data/recipes/<id>.json --sheet
 | `faq` | 2–4 条 `{"q", "a"}`，回答新手最常翻车的点 |
 | `videos` | `[{"title", "author", "url", "platform": "YouTube"}]`，**只填亲自核实存在的链接** |
 | `refs` | `[{"title", "url"}]` 参考过的网页，**只填真实打开过的** |
+| `kinds` | 可选。首页“按主料筛选”的分类，默认按菜名和头两样主料自动判断；判断错了再手填，可选 `pork` `poultry` `beeflamb` `seafood` `veg` `staple` |
 
 `text` 写清楚火候、时间、状态判断（“炒到出水后再收干”“筷子能轻松插入”），像师傅站在旁边讲。`tip` 一句话讲窍门或易错点。
 

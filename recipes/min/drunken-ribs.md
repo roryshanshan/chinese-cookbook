@@ -2,6 +2,10 @@
 
 > 闽菜 · 福建 · 福州 · Fuzhou Drunken Pork Ribs
 
+<img src="../../docs/photos/drunken-ribs.jpg" alt="醉排骨" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★★☆☆ 中等 | 约 1 小时（含腌制） | 3–4 人 | 酸甜、酥脆、蒜香、老酒香 |

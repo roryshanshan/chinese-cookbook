@@ -2,6 +2,10 @@
 
 > 徽菜 · 安徽 · 黄山（屯溪一带） · Huangshan Stewed Pigeon with Chinese Yam
 
+<img src="../../docs/photos/huangshan-braised-pigeon.jpg" alt="黄山炖鸽" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★☆☆☆ 简单 | 约 2.5 小时 | 2–4 人 | 清鲜、原汁原味、微甜、酥烂 |

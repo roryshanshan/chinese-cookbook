@@ -2,6 +2,10 @@
 
 > 粤菜 · 广东 · 珠三角 · Cantonese Steamed Sea Bass
 
+<img src="../../docs/photos/steamed-sea-bass.jpg" alt="清蒸鲈鱼" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★☆☆☆ 简单 | 约 30 分钟 | 3–4 人 | 鲜、嫩、葱香、豉油甜 |

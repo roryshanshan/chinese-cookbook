@@ -2,6 +2,10 @@
 
 > 闽菜 · 福建 · 厦门 · Xiamen Sweet Peanut Soup
 
+<img src="../../docs/photos/peanut-soup.jpg" alt="花生汤" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★☆☆☆ 简单 | 浸泡冷冻约 7 小时 + 煮约 2 小时 | 4 人 | 清甜、绵软、花生香 |

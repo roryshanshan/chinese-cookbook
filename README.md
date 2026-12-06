@@ -1,6 +1,6 @@
 # 八大菜系 · 图解食谱
 
-**54 道中国经典名菜，506 张步骤图解，每道菜附名厨视频。**
+**65 道中国经典名菜，615 张步骤图解，每道菜附名厨视频。**
 
 🌐 **在线阅读：<https://roryshanshan.github.io/chinese-cookbook/>**（推荐，手机上也好用，带“全屏跟做”模式）
 
@@ -60,6 +60,7 @@
 
 | 菜名 | 难度 | 用时 | 风味 |
 |---|---|---|---|
+| [樱桃肉](recipes/su/cherry-pork.md) | ★★★ | 2.5 小时 | 甜咸、红亮、酥烂 |
 | [蟹粉豆腐](recipes/su/crab-roe-tofu.md) | ★★★ | 50 分钟 | 鲜、嫩滑、蟹香 |
 | [红烧狮子头](recipes/su/lion-head-meatballs.md) | ★★★ | 2.5 小时 | 咸鲜、微甜、酱香 |
 | [南京盐水鸭](recipes/su/nanjing-salted-duck.md) | ★★★ | 约 24 小时（实操 1.5 小时） | 咸鲜、清香、肥而不腻 |
@@ -74,8 +75,13 @@
 
 | 菜名 | 难度 | 用时 | 风味 |
 |---|---|---|---|
+| [油焖春笋](recipes/zhe/braised-spring-bamboo.md) | ★★ | 30 分钟 | 咸甜、鲜嫩、油润 |
 | [东坡肉](recipes/zhe/dongpo-pork.md) | ★★★ | 3.5 小时 | 酱香、甜咸、酒香 |
 | [龙井虾仁](recipes/zhe/longjing-shrimp.md) | ★★★ | 30 分钟（另需上浆静置 1 小时） | 清鲜、茶香、滑嫩 |
+| [梅干菜扣肉](recipes/zhe/meicai-pork.md) | ★★★ | 3 小时 | 咸鲜、酱香、软糯 |
+| [宋嫂鱼羹](recipes/zhe/songsao-fish-soup.md) | ★★★ | 40 分钟 | 鲜、嫩、滑 |
+| [雪菜大汤黄鱼](recipes/zhe/yellow-croaker-pickled-greens.md) | ★★★ | 35 分钟 | 咸鲜、汤白、鱼嫩 |
+| [叫花鸡](recipes/zhe/beggars-chicken.md) | ★★★★ | 4 小时（另需腌制 2 小时） | 咸鲜、荷香、酥烂 |
 | [西湖醋鱼](recipes/zhe/west-lake-vinegar-fish.md) | ★★★★ | 30 分钟（另需饿养 1～2 天） | 酸甜、鲜嫩、姜香 |
 
 ## 闽菜（福建）
@@ -99,9 +105,14 @@
 
 | 菜名 | 难度 | 用时 | 风味 |
 |---|---|---|---|
+| [酸豆角炒肉末](recipes/xiang/sour-beans-minced-pork.md) | ★ | 25 分钟 | 酸辣、咸香、脆爽 |
 | [辣椒炒肉](recipes/xiang/chili-fried-pork.md) | ★★ | 25 分钟 | 香辣、咸鲜、镬气足 |
 | [剁椒鱼头](recipes/xiang/chopped-chili-fish-head.md) | ★★ | 45 分钟 | 鲜辣、咸香、微酸 |
+| [腊味合蒸](recipes/xiang/steamed-cured-meats.md) | ★★ | 1 小时 40 分钟 | 腊香、咸甜、微辣 |
+| [东安子鸡](recipes/xiang/dongan-chicken.md) | ★★★ | 1 小时 | 酸辣、麻香、鲜嫩 |
+| [小炒黄牛肉](recipes/xiang/hunan-stir-fried-beef.md) | ★★★ | 35 分钟 | 鲜辣、酸辣、嫩滑 |
 | [毛氏红烧肉](recipes/xiang/mao-braised-pork.md) | ★★★ | 100 分钟 | 咸甜、微辣、肥而不腻 |
+| [口味虾](recipes/xiang/spicy-crayfish.md) | ★★★ | 1 小时（另需吐泥 2 小时） | 麻辣、鲜香、紫苏香 |
 
 ## 徽菜（安徽）
 
@@ -122,7 +133,7 @@
 
 - 菜谱参考了经典做法、名厨视频与公开资料，每道菜都写明了用量、火候和判断标准，并整理了常见翻车原因。
 - 步骤图由 [`tools/illustrate.py`](tools/illustrate.py) 根据菜谱数据自动绘制，风格统一，改数据就能改图。
-- 成品照片来自 [Wikimedia Commons](https://commons.wikimedia.org/)，均为开放授权，作者与协议见各菜页面和 [CREDITS.md](CREDITS.md)。
+- 成品照片来自 [Wikimedia Commons](https://commons.wikimedia.org/)，均为开放授权，作者与协议见各菜页面和 [CREDITS.md](CREDITS.md)；找不到实拍的几道用 AI 生成示意图，页面上有标注。
 - 视频链接到原作者的 YouTube 频道，版权归原作者；国内用户可点每道菜下方的哔哩哔哩搜索链接。
 
 ## 参与贡献

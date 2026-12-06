@@ -2,6 +2,10 @@
 
 > 鲁菜 · 山东 · 济南 · Pan-Braised Egg-Coated Tofu (Guota Tofu)
 
+<img src="../../docs/photos/guota-tofu.jpg" alt="锅塌豆腐" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★☆☆☆ 简单 | 30 分钟 | 2–3 人 | 咸鲜、外香里嫩、葱姜香、汁尽入味 |

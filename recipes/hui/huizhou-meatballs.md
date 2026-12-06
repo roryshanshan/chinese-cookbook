@@ -2,6 +2,10 @@
 
 > 徽菜 · 安徽 · 徽州（歙县） · Huizhou Sweet Puffed-Rice Balls
 
+<img src="../../docs/photos/huizhou-meatballs.jpg" alt="徽州圆子" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★★★☆ 进阶 | 约 1.5 小时（不含泡米晾米） | 4–6 人（约 16 个） | 香甜、外酥内润、桂花香、果香 |

@@ -2,6 +2,10 @@
 
 > 徽菜 · 安徽 · 绩溪 · Huizhou Layered Hot Pot (Hu Shi Yipin Pot)
 
+<img src="../../docs/photos/huizhou-yipin-pot.jpg" alt="徽州一品锅" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★★★☆ 进阶 | 3 小时 | 6–8 人 | 咸鲜醇厚、层层入味、汤浓不腻、笋香 |

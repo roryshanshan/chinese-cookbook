@@ -2,6 +2,10 @@
 
 > 苏菜 · 江苏 · 苏州 / 扬州 · Tofu with Hairy Crab Meat and Roe
 
+<img src="../../docs/photos/crab-roe-tofu.jpg" alt="蟹粉豆腐" width="720">
+
+<sub>AI 生成的示意图，不是实拍</sub>
+
 | 难度 | 用时 | 份量 | 风味 |
 |---|---|---|---|
 | ★★★☆☆ 中等 | 50 分钟 | 3～4 人 | 鲜、嫩滑、蟹香、咸鲜微醋 |
